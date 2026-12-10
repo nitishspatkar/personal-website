@@ -6,14 +6,14 @@ intro: >-
 
 stats:
   - label: Theses supervised
-    value: "~18"
-    sub: Bachelor's & master's combined
+    value: "~30"
+    sub: BSc/MSc at FHNW (plus 3 at Bern)
     tone: primary
   - label: Students in SE projects
     value: "~200"
-    sub: Four years of semester-long teams
+    sub: Per year over four years at Bern
     tone: secondary
 
 student_work_heading: Student projects & theses by year
 student_work_intro: >-
-  Bachelor’s and master’s theses. Open a year to see the full list.
+  Bachelor’s and master’s theses, seminar projects, and FHNW IP5/IP6 projects. Open a year to see the full list.

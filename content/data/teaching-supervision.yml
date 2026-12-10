@@ -6,22 +6,24 @@ intro: >-
 
 teaching_blocks:
   - id: fhnw
-    period: Mar 2022 – present
-    institution: University of Applied Sciences and Arts Northwestern Switzerland (FHNW)
-    role: Research associate
+    period: 2022 – present
+    institution: FHNW University of Applied Sciences and Arts Northwestern Switzerland
+    role: Senior Research Associate
     items:
-      - iPro — Individual Software Project (FS26)
-      - Software Engineering (HS25)
-      - Requirements Engineering (FS23, HS23, FS22)
-      - Web Technologies (HS25, FS25)
-      - Certificate of Advanced Studies (CAS) in Digitalization and Sustainability (FS23)
-      - Projekt 3 & 4 Informatik — agile coach on year-long industry projects (FS24, HS24, FS23, HS23)
-      - Projekt 1 & 2 Informatik — team coach on year-long internal projects (RUP) (HS22, FS22)
+      - Web Technologies — co-lead (2025–2026)
+      - Software Engineering — co-lead (2025–2026)
+      - Individual Software Project (iPro) — independent instructor (2025)
+      - Requirements Engineering — co-lead (2023)
+      - Certificate of Advanced Studies (CAS) in Digitalization and Sustainability — co-lead (2023)
+      - Projekt 3 & 4 Informatik — agile coach on year-long industry projects (2023–2024)
+      - Projekt 1 & 2 Informatik — team coach on year-long internal projects (RUP) (2022)
+      - Student supervision — ~30 BSc/MSc theses (2022–2026)
 
   - id: bern
-    period: Mar 2018 – Feb 2022
+    period: 2018 – 2022
     institution: University of Bern
     role: Research assistant
     items:
-      - Led and supervised semester-long software engineering projects for ~200 students over four years (full-stack web applications from scratch).
-      - Independent instructor for the Seminar in Software Engineering (BSc/MSc) — research landscape and prototypical tools.
+      - Software Engineering Project — TA guiding ~200 students/year through full-stack web development (2018–2022).
+      - Seminar in Software Engineering (BSc/MSc) — independent instructor (2018–2022).
+      - Student supervision — 1 BSc and 2 MSc theses (2018–2022).

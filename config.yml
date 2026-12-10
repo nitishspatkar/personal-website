@@ -22,25 +22,21 @@ menu:
 
 params:
   cvDownloads:
-    - name: Industry CV
-      url: /pdfs/cv/Patkar_CV_July2026.pdf
-    - name: Research CV
-      url: /pdfs/cv/Patkar_CV_academic_July2026.pdf
+    - name: Academic CV
+      url: /pdfs/cv/Patkar-CV-Academic-Dec26.pdf
   GoogleAnalyticsID: "G-JHN7YQWQWR"
   # Optional: set alone to override default meta description (otherwise profileMode.subtitle is used).
   # description: "…"
   # Default <meta description> when a page has none (also used unless params.description is set).
   profileMode:
-    subtitle: "Senior Researcher at the University of Applied Sciences and Arts, Northwestern Switzerland (FHNW)"
+    subtitle: "Senior Research Associate at the University of Applied Sciences and Arts, Northwestern Switzerland (FHNW)"
     imageUrl: "circle.png"
     imageWidth: 160
     imageHeight: 160
 
   socialIcons:
-    - name: Industry CV
-      url: /pdfs/cv/Patkar_CV_July2026.pdf
-    - name: Research CV
-      url: /pdfs/cv/Patkar_CV_academic_July2026.pdf
+    - name: Academic CV
+      url: /pdfs/cv/Patkar-CV-Academic-Dec26.pdf
     - name: Email
       url: mailto:nitishspatkar@gmail.com
     - name: Google Scholar

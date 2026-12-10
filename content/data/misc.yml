@@ -6,8 +6,17 @@ intro: >-
 
 highlights:
   - title: Collaboration
-    body: Associate Member of the International Requirements Engineering Board (IREB); leads the survey team of the Special Interest Group on Digital Sustainability.
+    body: >-
+      Associate Member of the International Requirements Engineering Board (IREB);
+      leads the survey team of the Special Interest Group on Digital Sustainability.
     tone: primary
-  - title: Awards
-    body: Best Reviewer Award — REFSQ 2024 & 2025.
+  - title: Best Reviewer Award
+    body: >-
+      REFSQ 2025 — International Working Conference on Requirements Engineering:
+      Foundation for Software Quality.
     tone: secondary
+  - title: NextGen Industry Award
+    body: >-
+      FHNW 2026 — for an AI-supported matchmaking platform supervised as a
+      bachelor’s thesis project.
+    tone: surface

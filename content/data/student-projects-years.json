@@ -15,12 +15,12 @@
     {
       "title": "Clean Energy Exchange (CEEX): The Future of Energy Trading",
       "authors": "George Rowlands and Raphael Lüthy",
-      "meta": "IP5 student project, FHNW, January 2023"
+      "meta": "IP5 student project, FHNW, HS22"
     },
     {
       "title": "Adaptive user interfaces",
       "authors": "Adhurim Gervalla and Julian Frey",
-      "meta": "IP5 student project, FHNW, January 2023"
+      "meta": "IP5 student project, FHNW, HS22"
     },
     {
       "title": "Increasing stakeholder engagement with object cards",
@@ -31,23 +31,38 @@
   "2023": [
     {
       "title": "AI chart summarizer",
-      "authors": "Florin Barbisch and Luca Mazzotta"
+      "authors": "Florin Barbisch and Luca Mazzotta",
+      "meta": "IP5 student project, FHNW, HS23"
     },
     {
-      "title": "Marktplatz für „individuell“ gewachsenes Obst und Gemüse: Unterstützung des Backoffice",
-      "authors": "Yannick Hohler and Simona Mavilio"
+      "title": "Marktplatz für „individuell\" gewachsenes Obst und Gemüse: Unterstützung des Backoffice",
+      "authors": "Yannick Hohler and Simona Mavilio",
+      "meta": "IP5 student project, FHNW, HS23"
     },
     {
       "title": "Digital Horse Domain",
-      "authors": "Karin Güdel and Petra Kohler"
+      "authors": "Karin Güdel and Petra Kohler",
+      "meta": "IP5 student project, FHNW, HS23"
     },
     {
       "title": "Sustainability Navigator für die FHNW",
-      "authors": "Kevin Würsch and Philippe Fasel"
+      "authors": "Kevin Würsch and Philippe Fasel",
+      "meta": "IP5 student project, FHNW, HS23"
     },
     {
-      "title": "Visualisierung und Analyse von Daten von Fitnesstrackern",
-      "authors": "Elias Bräm and Francesco Lucia"
+      "title": "Clean Energy Exchange (CEEX)",
+      "authors": "Giancarlo Leo and Henrique Dias Ferreira",
+      "meta": "IP5 student project, FHNW, HS23"
+    },
+    {
+      "title": "Fehleranalyse und -korrektur in aufgezeichneten Leistungsdaten von Fitness-Trackern",
+      "authors": "Elias Bräm and Francesco Lucia",
+      "meta": "IP5 student project, FHNW, HS23"
+    },
+    {
+      "title": "The Swiss Indian startups/SMEs matchmaking platform",
+      "authors": "George Rowlands and Raphael Lüthy",
+      "meta": "IP6 student project, FHNW, HS23"
     },
     {
       "title": "Automatic Generation of User Interfaces",
@@ -55,11 +70,17 @@
       "meta": "Bachelor's thesis, FHNW, August 2023"
     },
     {
-      "title": "The Swiss Indian startups/SMEs matchmaking platform",
-      "authors": "George Rowlands and Raphael Lüthy"
+      "title": "Clean Energy Exchange (CEEX): The Future of Energy Trading",
+      "authors": "Etienne Frei and Joel Messerli",
+      "meta": "IP5 student project, FHNW, FS23"
     },
     {
-      "title": "Are user stories really “Done”? Gaining insights into the life of a user story after it’s implemented",
+      "title": "Analyse und Visualisierung von Verhaltensänderungen zur Förderung eines nachhaltigen Lebensstils",
+      "authors": "Christian Gémesi and Lorin Desch",
+      "meta": "IP5 student project, FHNW, FS23"
+    },
+    {
+      "title": "Are user stories really \"Done\"? Gaining insights into the life of a user story after it's implemented",
       "authors": "Festim Jetishi and Jan Säuberli",
       "meta": "Bachelor's thesis, FHNW, August 2023"
     }
@@ -67,109 +88,237 @@
   "2024": [
     {
       "title": "From Search to Trust: towards sustainable B2B matchmaking",
-      "authors": "Marc Föry and Yves Hunziker"
+      "authors": "Marc Föry and Yves Hunziker",
+      "meta": "IP5 student project, FHNW, FS24"
     },
     {
       "title": "Innovative Prompt Management for LLMs",
-      "authors": "Jack Gläser and Simon Lüscher"
+      "authors": "Jack Gläser and Simon Lüscher",
+      "meta": "IP5 student project, FHNW, FS24"
     },
     {
       "title": "Artha — The new way of water",
-      "authors": "Jan Zimmerman and Sven Ziörjen"
+      "authors": "Jan Zimmermann and Sven Ziörjen",
+      "meta": "IP5 student project, FHNW, FS24"
     },
     {
       "title": "AI for RE — Providing AI Support for the Future Requirements Engineer",
-      "authors": "Nathanael Düblin and Nadja Kälin"
+      "authors": "Nathanael Düblin and Nadja Kälin",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
       "title": "Analyse und Visualisierung von aufgezeichneten Trainingsdaten",
-      "authors": "Elias Bräm and Francesco Lucia"
+      "authors": "Elias Bräm and Francesco Lucia",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
-      "title": "“What do you think, dear developer?” — A feedback-driven approach for better software development",
-      "authors": "Petra Kohler and Nick Bauer"
+      "title": "\"What do you think, dear developer?\" —  A Feedback-Driven Approach for better software development",
+      "authors": "Nick Bauer and Petra Kohler",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
       "title": "Clean Energy Exchange (CEEX)",
-      "authors": "Andrea Mangione and Dario Voser"
+      "authors": "Andrea Mangione and Dario Voser",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
       "title": "Roam Network — Community-Driven Network Transformation",
-      "authors": "Yannick Hohler and Elena Algaria"
+      "authors": "Elena Algaria and Yannick Hohler",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
-      "title": "“What’s that error?” — Let’s make the error messages actionable",
-      "authors": "Loren Desch and Antonio Salvia"
+      "title": "\"What's that error?\" —  let's make the error messages actionable",
+      "authors": "Loren Desch and Antonio Salvia",
+      "meta": "IP6 student project, FHNW, FS24"
     },
     {
       "title": "Artha — The new way of water",
-      "authors": "Stefan Simic and Damjan Stojanovic"
+      "authors": "Stefan Simic and Damjan Stojanovic",
+      "meta": "IP5 student project, FHNW, HS24"
     },
     {
-      "title": "HackHub: Revolutionizing Data Management and Exchange in Hackatons",
-      "authors": "Odelia Sephora Sajtschik"
+      "title": "HackHub: Revolutionizing Data Management and Exchange in Hackathons",
+      "authors": "Odelia Sephora Sajtschik",
+      "meta": "IP5 student project, FHNW, HS24"
     }
   ],
   "2025": [
     {
       "title": "KI für Requirements Engineering — Unterstützung für den Requirements Engineer der Zukunft",
-      "authors": "Megan Hollinger and Ramona Zürcher"
+      "authors": "Megan Hollinger and Ramona Zürcher",
+      "meta": "IP6 student project, FHNW, FS25"
     },
     {
       "title": "Smart Meter-App: Alltagshilfe für ältere Menschen",
-      "authors": "Raphael Kumbartzki and Francine Schwarb"
+      "authors": "Raphael Kumbartzki and Francine Schwarb",
+      "meta": "IP5 student project, FHNW, FS25"
     },
     {
       "title": "Intuitiver Konfigurator für Schalldämmmaterialien in der Baubranche",
-      "authors": "Florian Christ and Nicola Liechti"
+      "authors": "Florian Christ and Nicola Liechti",
+      "meta": "IP5 student project, FHNW, FS25"
     },
     {
       "title": "HackHub: Revolutionierung des Datenmanagements und -austauschs bei Hackathons",
-      "authors": "Carmen Koch and Tobias Wahl"
+      "authors": "Carmen Koch and Tobias Wahl",
+      "meta": "IP6 student project, FHNW, FS25"
     },
     {
       "title": "Plattform zur Analyse von Entwicklerzufriedenheit und Produktivität in agilen Teams",
-      "authors": "Xeno Isenegger and Gideon Monterosa"
+      "authors": "Xeno Isenegger and Gideon Monterosa",
+      "meta": "IP5 student project, FHNW, FS25"
     },
     {
       "title": "Better ways to manage prompts in LLM Chatbots",
-      "authors": "Jack Gläser and Simon Lüscher"
+      "authors": "Jack Gläser and Simon Lüscher",
+      "meta": "IP6 student project, FHNW, FS25"
     },
     {
       "title": "AI-based assistant for personalized relocation",
-      "authors": "Stefan Simic and Damjan Stojanovic"
+      "authors": "Stefan Simic and Damjan Stojanovic",
+      "meta": "IP6 student project, FHNW, FS25"
+    },
+    {
+      "title": "KI-gestützte Neukonfiguration der Businesssoftware enablerr",
+      "authors": "Moritz Würth",
+      "meta": "IP6 student project, FHNW, FS25"
     },
     {
       "title": "AI Selfie App 2.0: Find yourself in a story",
-      "authors": "Hava Fuga"
+      "authors": "Hava Fuga",
+      "meta": "IP6 student project, FHNW, FS25"
     },
     {
       "title": "Automated Creation, Validation, and Evolution of Personas",
-      "authors": "Miro De Nardo and Andrin Sibold"
+      "authors": "Miro De Nardo and Andrin Sibold",
+      "meta": "IP5 student project, FHNW, HS25"
     },
     {
       "title": "Interactive Simulation of Grid Flexibility Using Configurable Energy Devices",
-      "authors": "Eric Brukner and Merlin van der Kolk"
+      "authors": "Eric Brukner and Merlin van der Kolk",
+      "meta": "IP5 student project, FHNW, HS25"
     },
     {
       "title": "Smart Companion: Adaptive Support and Smart Energy Feedback for Elderly People",
-      "authors": "Raphael Kumbartzki and Francine Schwarb"
+      "authors": "Raphael Kumbartzki and Francine Schwarb",
+      "meta": "IP6 student project, FHNW, HS25"
     },
     {
       "title": "Interactive Dashboard for Longitudinal Analysis of Digital Sustainability Survey Data",
-      "authors": "Orkun Atasoy and Timon Gisler"
+      "authors": "Orkun Atasoy and Timon Gisler",
+      "meta": "IP5 student project, FHNW, HS25"
     },
     {
       "title": "Advancing Yappi: Intelligent Integration of Developer Well-Being and Productivity Data",
-      "authors": "Xeno Isenegger and Gideon Monterosa"
+      "authors": "Xeno Isenegger and Gideon Monterosa",
+      "meta": "IP6 student project, FHNW, HS25"
     },
     {
       "title": "Intuitiver Konfigurator für Schalldämmmaterialien in der Baubranche 2.0",
-      "authors": "Nicola Liechti"
+      "authors": "Nicola Liechti",
+      "meta": "IP6 student project, FHNW, HS25"
     },
     {
       "title": "Automation and personalization of the relocation process",
-      "authors": "Selina Lanz and Michelle Rickenmann"
+      "authors": "Selina Lanz and Michelle Rickenmann",
+      "meta": "IP5 student project, FHNW, HS25"
+    },
+    {
+      "title": "Exploring Feature Implementation in Open Source Software Projects Using GitHub API",
+      "authors": "Aimen Fahmi",
+      "meta": "Master's thesis, FHNW, 2025"
+    }
+  ],
+  "2026": [
+    {
+      "title": "Intuitiver Konfigurator für Schalldämmmaterialien in der Baubranche",
+      "authors": "Orkun Atasoy and Timon Gisler",
+      "meta": "IP6 student project, FHNW, FS26"
+    },
+    {
+      "title": "How Green Is Your Ride? Calculating the Carbon Footprint of Mobility",
+      "authors": "Thanushigaa Mahenthirarajah and Mithuna Thillainathan",
+      "meta": "IP6 student project, FHNW, FS26"
+    },
+    {
+      "title": "Bloem: A Digital Platform for Circular Fashion and Sustainable Consumption",
+      "authors": "Emirhan Karaca and Emil Sezairi",
+      "meta": "IP5 student project, FHNW, FS26"
+    },
+    {
+      "title": "Was kann Nutzerfeedback über die Nachhaltigkeit von Software verraten?",
+      "authors": "Dominik Kolar and Nico Nagl",
+      "meta": "IP6 student project, FHNW, FS26"
+    },
+    {
+      "title": "BadenConnect: A Matchmaking Platform to Support the Baden 4.0 Initiative",
+      "authors": "Luca Nana and Andrei Oleniuc",
+      "meta": "IP5 student project, FHNW, FS26"
+    },
+    {
+      "title": "Kreatives Storytelling und digitale Teilhabe im Museum: App-Konzept für technikferne Zielgruppen",
+      "authors": "Fabian Bähler and Yanik Hofmann",
+      "meta": "IP5 student project, FHNW, FS26"
+    },
+    {
+      "title": "Staying Cool — Digitale Plattform für klimaangepasste Stadtgestaltung",
+      "authors": "Matias Pizzolato and Florin Zuberbühler",
+      "meta": "IP6 student project, FHNW, HS26"
+    },
+    {
+      "title": "Cyber-Security verständlich machen — ein Entscheidungstool für NPOs und KMUs",
+      "authors": "Zaid Ebrahimkhil and Elham Sharifi",
+      "meta": "IP5 student project, FHNW, HS26"
+    },
+    {
+      "title": "SusTrack: Nachhaltigkeits-Trends in App-Reviews erkennen",
+      "authors": "Tim Fehlmann and Oleksandra Vaskivska",
+      "meta": "IP5 student project, FHNW, HS26"
+    },
+    {
+      "title": "Geführter Produktkonfigurator für Laien in der Baubranche",
+      "authors": "Hacer Kalemci and Larissa Tharshan",
+      "meta": "IP5 student project, FHNW, HS26"
+    },
+    {
+      "title": "Rollenspezifische Wohlbefindensmessungen in agilen Entwicklungsteams",
+      "authors": "Emirhan Karaca and Prathap Thiruchchelvam",
+      "meta": "IP6 student project, FHNW, HS26"
+    },
+    {
+      "title": "Effizient und sicher durchs Zementwerk — ein digitales Verkehrsleitsystem für Jura-Cement",
+      "authors": "Maurice Meier and Aswin Senthilrajan",
+      "meta": "IP5 student project, FHNW, HS26"
+    },
+    {
+      "title": "Reviews in IDE",
+      "authors": "Rajeshwar Rao Thota",
+      "meta": "Master's thesis, FHNW, 2026"
+    },
+    {
+      "title": "Structured vs NL prompts",
+      "authors": "Michal Okrasa",
+      "meta": "Master's thesis, FHNW, 2026"
+    },
+    {
+      "title": "Feature Issues",
+      "authors": "Julien Chopin",
+      "meta": "Bachelor's thesis, FHNW, 2026"
+    },
+    {
+      "title": "IDE UI interventions",
+      "authors": "Jue Wang",
+      "meta": "Seminar project, University of Bern, 2026"
+    },
+    {
+      "title": "AI dataset branches analysis",
+      "authors": "Yibole",
+      "meta": "Seminar project, University of Bern, 2026"
+    },
+    {
+      "title": "LLM intent analysis Plugin Middleware",
+      "authors": "Nikita",
+      "meta": "Seminar project, University of Bern, 2026"
     }
   ]
 }

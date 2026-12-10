@@ -5,12 +5,15 @@ intro: >-
   Industry innovation projects as Principal Investigator, with a summary of broader collaborative exposure.
 
 pi_projects:
+  - period: "2026"
+    title: "Bloem: Unlocking the Potential of Local Second-Hand Shops Through Digital Innovation"
+    meta: "Innosuisse · Principal Investigator · ~15'000 CHF"
   - period: "2025"
     title: "AI-Assistant for faster Software Project Planning in SMBs: Approaching a human-centric feedback workflow"
     meta: "129.398 INNO-ICT · Principal Investigator · ~15'000 CHF"
   - period: "2025"
     title: "Multi-model forecasting engine for PV production and load in active distribution grids"
-    meta: "121.582 IP-EE · Principal Investigator · ~43'000 CHF"
+    meta: "121.582 IP-EE · Principal Investigator · ~457'000 CHF"
 
 collaborator_summary:
   count: 13

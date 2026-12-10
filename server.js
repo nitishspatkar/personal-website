@@ -46,7 +46,12 @@ const cvDownloads = (() => {
     return list.filter((d) => d && d.url && d.name);
   }
   const fromSocial = (site.params?.socialIcons || []).filter(
-    (s) => s && s.url && String(s.url).includes("/pdfs/cv/") && s.name
+    (s) =>
+      s &&
+      s.url &&
+      String(s.url).includes("/pdfs/") &&
+      /\.(pdf|docx?)(\?|$)/i.test(String(s.url)) &&
+      s.name
   );
   if (fromSocial.length) return fromSocial.map((s) => ({ name: s.name, url: s.url }));
   const legacy = site.params?.cvPdfUrl;

@@ -1,6 +1,7 @@
 /**
  * Ensures every /pdfs/… path referenced in content/data/student-projects-years.json
- * and config.yml exists under public/pdfs/ (any subfolder). Exit 1 if any are missing.
+ * and config.yml exists under public/pdfs/ (any subfolder). Checks PDF and Word CV files.
+ * Exit 1 if any are missing.
  */
 const fs = require("fs");
 const path = require("path");
@@ -20,7 +21,7 @@ function pdfRelPathsOnDisk() {
       const rel = relBase ? `${relBase}/${name.name}` : name.name;
       if (name.isDirectory()) {
         walk(full, rel);
-      } else if (name.name.endsWith(".pdf")) {
+      } else if (/\.(pdf|docx?)$/i.test(name.name)) {
         set.add(rel.replace(/\\/g, "/"));
       }
     }
@@ -37,6 +38,9 @@ function refsFromStudentProjects() {
     for (const e of data[year]) {
       if (e.pdf && e.pdf.startsWith("/pdfs/")) {
         refs.push(e.pdf.replace(/^\/pdfs\//, ""));
+      }
+      if (e.docx && e.docx.startsWith("/pdfs/")) {
+        refs.push(e.docx.replace(/^\/pdfs\//, ""));
       }
     }
   }
@@ -76,5 +80,5 @@ if (missing.length) {
 console.log(
   "OK:",
   needed.length,
-  "local PDF path(s) checked under public/pdfs/"
+  "local file path(s) checked under public/pdfs/"
 );

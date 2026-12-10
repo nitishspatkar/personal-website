@@ -1,21 +1,21 @@
 /* Editorial CV tokens — see Design Documentation/DESIGN.md */
 :root {
-  --primary: #515f74;
-  --on-primary: #f6f7ff;
-  --primary-container: #d5e3fd;
-  --secondary: #506076;
+  --primary: #2f2f2f;
+  --on-primary: #ffffff;
+  --primary-container: #f0f0f0;
+  --secondary: #4a4a4a;
   --surface: #ffffff;
   --surface-dim: #e8e8e8;
   --surface-container: #f0f0f0;
-  --surface-container-low: #f5f5f5;
+  --surface-container-low: #f7f7f7;
   --surface-container-high: #ebebeb;
   --surface-container-highest: #e6e6e6;
   --surface-container-lowest: #ffffff;
-  --on-surface: #2a3439;
-  --on-surface-variant: #566166;
-  --outline-variant: #a9b4b9;
-  --outline: #717c82;
-  --secondary-container: #d3e4fe;
+  --on-surface: #1f1f1f;
+  --on-surface-variant: #5a5a5a;
+  --outline-variant: #c4c4c4;
+  --outline: #6e6e6e;
+  --secondary-container: #f0f0f0;
   --font: "Inter", system-ui, sans-serif;
   --space-section: 4rem;
   --radius-md: 0.375rem;

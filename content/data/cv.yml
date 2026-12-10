@@ -1,4 +1,4 @@
-# Structured CV for the homepage — keep summaries tight; full detail lives in the PDF / work_experiences page.
+# Structured CV for the homepage — keep summaries tight; full detail lives in the PDF.
 
 languages:
   - name: German
@@ -12,38 +12,38 @@ languages:
 
 education:
   - institution: University of Bern
-    degree: Ph.D. Computer Science
-    meta: March 2022 · Switzerland
+    degree: Ph.D. in Software Engineering
+    meta: 2018–2022 · Switzerland
   - institution: University of Paderborn
-    degree: M.Sc. in Computer Science
-    meta: March 2018 · Germany
+    degree: M.Sc. in Software Engineering
+    meta: 2014–2018 · Germany
   - institution: University of Mumbai
     degree: B.E. in Computer Science
-    meta: May 2011 · India
+    meta: 2008–2012 · India
 
 experience:
   - company: University of Applied Sciences and Arts Northwestern Switzerland (FHNW)
-    role: Senior Researcher
+    role: Senior Research Associate
     location: Brugg, CH
-    period: Mar 2022 – Present
-    summary: Applied research with SMEs and startups, PI on industry collaborations, teaching and thesis supervision in RE and software construction, and agile coaching at scale.
+    period: 2022 – Present
+    summary: PI on industry collaborations, technical lead in ~13 research innovation projects, teaching and supervision.
   - company: University of Bern
     role: Research Assistant
     location: Bern, CH
-    period: Feb 2018 – Feb 2022
-    summary: Mentored large student cohorts on end-to-end software projects; taught seminars bridging SE research and practice.
+    period: 2018 – 2022
+    summary: Mentored large student cohorts on end-to-end software projects; independent instructor in SE seminars.
   - company: ActiDo GmbH
     role: Web Developer
     location: Paderborn, DE
-    period: Jan 2017 – Jan 2018
-    summary: React front-ends from detailed UI/UX specifications.
+    period: 2017 – 2018
+    summary: Web development involving front and backend.
   - company: University of Paderborn
     role: Research Assistant
     location: Paderborn, DE
-    period: Jan 2016 – Jan 2018
-    summary: Requirements work and SPA prototype with Angular and Django REST for industry clients.
+    period: 2016 – 2018
+    summary: Stakeholder management and web development.
   - company: Infosys Ltd.
     role: Systems Engineer
-    location: Pune, IN
-    period: Jan 2012 – Jan 2014
-    summary: PLM platforms (Windchill) and enterprise web delivery for telecom.
+    location: Bangalore & Pune, IN
+    period: 2012 – 2014
+    summary: PLM platform customization and enterprise web delivery for telecom.

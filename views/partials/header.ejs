@@ -34,7 +34,11 @@
         <% if (typeof cvDownloads !== 'undefined' && cvDownloads && cvDownloads.length) { %>
         <div class="btn-cv-group">
           <% cvDownloads.forEach(function (cv, i) { %>
-          <a class="btn-cv<%= i > 0 ? ' btn-cv--secondary' : '' %>" href="<%= cv.url %>"><%= cv.name %></a>
+          <a
+            class="btn-cv<%= i > 0 ? ' btn-cv--secondary' : '' %>"
+            href="<%= cv.url %>"
+            <% if (/\.pdf(\?|$)/i.test(String(cv.url || ''))) { %>target="_blank" rel="noopener noreferrer"<% } %>
+          ><%= cv.name %></a>
           <% }); %>
         </div>
         <% } %>

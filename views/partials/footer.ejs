@@ -3,8 +3,16 @@
     <p class="site-footer__copy">© <%= new Date().getFullYear() %> <%= siteTitle %></p>
     <% if (socialIcons && socialIcons.length) { %>
     <ul class="site-footer__links">
-      <% socialIcons.forEach(function (s) { %>
-      <li><a class="site-footer__link" href="<%= s.url %>"><%= s.name %></a></li>
+      <% socialIcons.forEach(function (s) {
+           var openBlank = /\.pdf(\?|$)/i.test(String(s.url || '')) || /^https?:\/\//i.test(String(s.url || ''));
+      %>
+      <li>
+        <a
+          class="site-footer__link"
+          href="<%= s.url %>"
+          <% if (openBlank) { %>target="_blank" rel="noopener noreferrer"<% } %>
+        ><%= s.name %></a>
+      </li>
       <% }); %>
     </ul>
     <% } %>

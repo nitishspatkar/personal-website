@@ -10,7 +10,7 @@ menu:
     - name: Supervision
       url: supervision/
       weight: 2
-    - name: Innovation Projects
+    - name: Projects
       url: innovation-projects/
       weight: 3
     - name: Community Service

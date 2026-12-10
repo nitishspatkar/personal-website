@@ -75,7 +75,7 @@ function loadResearchProjects() {
   } catch (e) {
     console.warn("content/data/research-projects.yml:", e.message);
     return {
-      title: "Innovation Projects",
+      title: "Projects",
       pi_projects: [],
       collaborator_summary: null,
     };
@@ -340,7 +340,7 @@ for (const [urlPath, rel, fallbackTitle] of pageRoutes) {
 app.get("/innovation-projects/", (req, res) => {
   const research = loadResearchProjects();
   renderPage(res, "research-projects", {
-    title: research.title || "Innovation Projects",
+    title: research.title || "Projects",
     description: research.description || defaultMetaDescription,
     research,
     path: "/innovation-projects/",

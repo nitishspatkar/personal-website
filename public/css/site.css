@@ -31,7 +31,8 @@
 html {
   font-size: 100%;
   -webkit-font-smoothing: antialiased;
-  background: #ffffff;
+  color-scheme: light;
+  background-color: #ffffff;
 }
 
 body.site-body {
@@ -43,7 +44,7 @@ body.site-body {
   font-size: 0.875rem;
   line-height: 1.6;
   color: var(--on-surface);
-  background: var(--surface);
+  background-color: #ffffff;
   overflow-x: hidden;
 }
 
